@@ -11,7 +11,7 @@
     <build>
         <plugins>
             <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
+                <groupId>DUYAPP</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.8.1</version>
                 <configuration>
@@ -35,8 +35,8 @@
     <distributionManagement>
         <repository>
             <id>github</id>
-            <name>GitHub TobseF Apache Maven Packages</name>
-            <url>https://maven.pkg.github.com/TobseF/HelloMaven</url>
+            <name>GitHub PhamDangDuy</name>
+            <url>https://github.com/25021695-PhamDangDuy/T</url>
         </repository>
     </distributionManagement>
 
