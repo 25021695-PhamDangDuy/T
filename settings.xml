@@ -22,8 +22,8 @@
     <servers>
         <server>
             <id>github</id>
-            <username>${env.GITHUB_USERNAME}</username>
-            <password>${env.GITHUB_TOKEN}</password>
+            <username>${env.25021695_PhamDangDuy}</username>
+            <password>${env.07092007}</password>
         </server>
     </servers>
 </settings>
